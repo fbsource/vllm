@@ -249,7 +249,7 @@ pub fn detect_chat_template_content_format(template: &str) -> ChatTemplateConten
     let ast = match parse(
         template,
         "template",
-        SyntaxConfig {},
+        SyntaxConfig::default(),
         WhitespaceConfig::default(),
     ) {
         Ok(ast) => ast,
