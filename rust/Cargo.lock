@@ -2902,7 +2902,7 @@ checksum = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 [[package]]
 name = "oss-harmony"
 version = "0.0.11"
-source = "git+https://github.com/oss-harmony/harmony?tag=v0.0.11#76e849426cc092f84509e31a17027755f67d662a"
+source = "git+https://github.com/oss-harmony/harmony?rev=76e849426cc092f84509e31a17027755f67d662a#76e849426cc092f84509e31a17027755f67d662a"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
